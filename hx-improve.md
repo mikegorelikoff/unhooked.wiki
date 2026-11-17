@@ -24,6 +24,10 @@ To preview how a short request routes, run `hx route "improve a guarded flow"`.
 
 **Related prerequisites** [`hx-spec`](hx-spec).
 
+## Practical handoff
+
+Begin with a concrete recurring failure and run `hx improve signals` to inspect the evidence. Configure an evaluation runner before proposing a change. Supply an editor for a flow, description or team layer. Step text can use the bundled editor. Keep the proposal ID and compare baseline and candidate results before approval. [Improvement workflow](Project-flows#improve-a-skill-or-flow).
+
 ## Inputs and outputs
 
 - Input `artifact` (artifact, required).

@@ -1,16 +1,37 @@
 # Workflow map
 
-Choose the stage that matches the evidence you have. A small task can start at its spec. For a new product, start with discovery and planning. The map shows typical handoffs, and a project can define its own guarded sequence.
+Enter at the stage that matches the evidence you already have. The arrows show typical handoffs. A scoped ticket can start with its specification, and an existing diff can start at review.
 
-| Stage | Start here | Evidence to carry forward |
+```mermaid
+flowchart LR
+    A["Explore and plan"] --> B["Specify and design"]
+    B --> C["Implement"]
+    C --> D["Review and verify"]
+    D --> E["Prepare release"]
+```
+
+## Choose your starting point
+
+| You already have | Start with | Continue when |
 | --- | --- | --- |
-| Explore an idea | [hx-idea](hx-idea) then [hx-opportunity](hx-opportunity), or [hx-discover](hx-discover) for an unclear request | An idea card, evidence-backed opportunities, options and questions |
-| Plan delivery | [hx-prfaq](hx-prfaq), [hx-goals](hx-goals), [hx-impact-map](hx-impact-map), [hx-story-map](hx-story-map), [hx-decompose](hx-decompose), [hx-estimate](hx-estimate), [hx-prioritize](hx-prioritize), [hx-sprint-plan](hx-sprint-plan) | Vision, goals, ranked stories and sprint scope |
-| Specify the change | [hx-spec](hx-spec), [hx-spec-review](hx-spec-review), [hx-architecture](hx-architecture), [hx-ux](hx-ux), [hx-test-cases](hx-test-cases) | Requirements, criteria, decisions and a test plan |
-| Build and assess the diff | [hx-branch](hx-branch), [hx-implement](hx-implement), [hx-quality-gate](hx-quality-gate), [hx-code-review](hx-code-review) | An approved implementation scope, a tested diff and review findings |
-| Verify and prepare release | [hx-qa](hx-qa), [hx-verify](hx-verify), [hx-commit](hx-commit), [hx-release](hx-release) | Traceable verification, an approved commit and a readiness report |
-| Learn from the work | [hx-retro](hx-retro), [hx-coach](hx-coach), [hx-skill-eval](hx-skill-eval), [hx-improve](hx-improve) | Follow-up actions and evaluated changes |
+| A rough idea | [hx-idea](hx-idea), then [hx-opportunity](hx-opportunity) | You have an idea card and evidence or hypotheses about the user problem. Continue to [planning skills](Skills#discovery-and-planning). |
+| An unclear request | [hx-discover](hx-discover) | Stakeholders can choose between real options and answer the gaps. Bring that decision into [hx-spec](hx-spec). |
+| A ticket with an expected outcome | [hx-spec](hx-spec) | The requirements have criteria and scenarios and the spec is submitted. Review it with [hx-spec-review](hx-spec-review). |
+| An approved spec | [hx-implement](hx-implement) | Scope approval is current and a tested diff exists. Hand the diff to [hx-quality-gate](hx-quality-gate) or [hx-code-review](hx-code-review). |
+| A diff and a spec | [hx-quality-gate](hx-quality-gate), then [hx-verify](hx-verify) | Findings are resolved and each required behavior has verification evidence. Get separate approval for [hx-commit](hx-commit). |
+| Committed work with release evidence | [hx-release](hx-release) | The readiness report states which checks passed and provides draft PR bodies. |
+| Evidence of repeated friction | [hx-coach](hx-coach), [hx-retro](hx-retro) or [hx-improve](hx-improve) | The team has a concrete next action or a reviewed improvement proposal. |
+| A recurring team workflow | [Project flows](Project-flows) | A named graph passes validation and its required skill pack is installed. |
 
-Use [hx-blind-cases](hx-blind-cases) for missing coverage in a spec, [hx-edge-cases](hx-edge-cases) for boundaries within specified behavior and [hx-bug-hunt](hx-bug-hunt) for confirmed code defects. [hx-flow](hx-flow) routes a request when you do not know the skill name. [hx-orchestrate](hx-orchestrate) reads the current ticket state and starts the next phase.
+## Choose how to start it
 
-See the complete [skill reference](Skills) and the [project flow commands](Project-flows).
+| Mechanism | What happens |
+| --- | --- |
+| `hx route "spec this ticket DEMO-42"` | Prints which installed skill or named flow matches. It does not start work. |
+| [hx-flow](hx-flow) | Takes a request, resolves the route and starts the selected skill or flow. |
+| [hx-orchestrate](hx-orchestrate) | Reads the state of a ticket, starts its next phase and reports the handoff. |
+| `hx flow start` | Starts a named graph. Complete the active skill and use `hx flow next` to evaluate its outgoing guard. |
+
+Use [hx-blind-cases](hx-blind-cases) for missing spec coverage, [hx-edge-cases](hx-edge-cases) for extremes of specified behavior, and [hx-bug-hunt](hx-bug-hunt) for confirmed code defects.
+
+[All skills](Skills) · [Common tasks](Common-tasks) · [CLI quick reference](CLI-quick-reference)

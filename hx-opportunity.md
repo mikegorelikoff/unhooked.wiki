@@ -18,7 +18,7 @@ Explores a captured idea into an opportunity solution tree (opportunities, solut
 hx start .agents/skills/hx-opportunity
 ```
 
-Run from the root of a project initialized with `hx init`. Install the full pack or choose this skill in a custom pack.
+Run from the root of a project initialized with `hx init`. The basic and full packs include this skill. You can also choose it in a custom pack.
 
 To preview how a short request routes, run `hx route "explore the opportunity"`.
 

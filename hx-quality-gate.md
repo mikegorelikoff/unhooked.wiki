@@ -18,7 +18,7 @@ Reviews a finished diff against the repository's own patterns, records typed fin
 hx start .agents/skills/hx-quality-gate
 ```
 
-Run from the root of a project initialized with `hx init`. Install the full pack or choose this skill in a custom pack.
+Run from the root of a project initialized with `hx init`. The basic and full packs include this skill. You can also choose it in a custom pack.
 
 To preview how a short request routes, run `hx route "quality gate"`.
 

@@ -18,7 +18,7 @@ Routes a request to the single hx skill that handles it and starts that skill.
 hx start .agents/skills/hx-flow
 ```
 
-Run from the root of a project initialized with `hx init`. Install the full pack or choose this skill in a custom pack.
+Run from the root of a project initialized with `hx init`. The basic and full packs include this skill. You can also choose it in a custom pack.
 
 This skill is the router. Start it explicitly to hand a request to the matching skill or flow.
 

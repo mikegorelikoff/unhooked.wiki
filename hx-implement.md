@@ -18,11 +18,17 @@ Implements an approved spec task by task, with tests, only while the scope appro
 hx start .agents/skills/hx-implement
 ```
 
-Run from the root of a project initialized with `hx init`. Install the full pack or choose this skill in a custom pack.
+Run from the root of a project initialized with `hx init`. The basic and full packs include this skill. You can also choose it in a custom pack.
 
 To preview how a short request routes, run `hx route "implement"`.
 
 **Related prerequisites** [`hx-spec`](hx-spec).
+
+## Practical handoff
+
+Start from a reviewed and approved spec with tasks. Step 1 lists the intended files and checks and verifies a separate scope approval. Obtain that approval before changing code. The default run uses the sequential code step. The waves step is disabled unless a configuration layer enables it. [Approval and gate behavior](Runtime-and-gates).
+
+When the diff and tests are ready, send them to [hx-quality-gate](hx-quality-gate), then [hx-verify](hx-verify). Commit approval is handled separately by [hx-commit](hx-commit).
 
 ## Inputs and outputs
 

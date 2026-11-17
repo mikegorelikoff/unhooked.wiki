@@ -29,3 +29,10 @@ Choose the basic or full pack in the wizard and review the files it will write. 
 | `hx route "spec this ticket DEMO-42"` | The matching skill name `hx-spec` when the basic or full pack is installed. This only previews routing. |
 
 Open [hx-tour](hx-tour) for the three steps, or use the [Workflow map](Workflow-map) to choose a real task. Understand where the result is recorded in [Runtime and gates](Runtime-and-gates).
+
+
+## Try a step with a real gate
+
+The tour introduces gates. The [DEMO-42 worked ticket](https://github.com/mikegorelikoff/unhooked/blob/main/docs/getting-started.md#work-a-real-ticket) lets you see one in action. An open `Q-01` holds the run at step 2. After a stakeholder answer is recorded, the next step checks that the criterion has a scenario. The final step submits a spec for review.
+
+Use [Common tasks](Common-tasks) for more examples, or the [workflow map](Workflow-map) to find your next skill.

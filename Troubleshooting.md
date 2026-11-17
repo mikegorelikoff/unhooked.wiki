@@ -11,3 +11,5 @@
 | An edited pack behaves unexpectedly | Run `hx validate` and inspect effective values with `hx activate <skill> --json`. |
 
 [hx-doctor](hx-doctor) includes an agent workflow for diagnosing setup. [Configuration](Configuration) shows where to put lasting overrides.
+
+For a real gate failure, follow [Common tasks](Common-tasks#unblock-a-failed-gate). If a run only needs a person's answer, follow [the resume example](Common-tasks#resume-a-run-or-answer-a-question).

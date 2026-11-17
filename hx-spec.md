@@ -18,9 +18,15 @@ Turns a ticket or feature request into a checked spec artifact: requirements, ac
 hx start .agents/skills/hx-spec
 ```
 
-Run from the root of a project initialized with `hx init`. Install the full pack or choose this skill in a custom pack.
+Run from the root of a project initialized with `hx init`. The basic and full packs include this skill. You can also choose it in a custom pack.
 
 To preview how a short request routes, run `hx route "write spec"`.
+
+## Practical handoff
+
+For a ticket with a known ID, use `hx start .agents/skills/hx-spec --set workflow.ticket=DEMO-42`. The run records requirements, criteria and scenarios in the ticket artifact. An open blocking question must be answered before step 2 ends. [Run the full DEMO-42 example](https://github.com/mikegorelikoff/unhooked/blob/main/docs/getting-started.md#work-a-real-ticket).
+
+After submission, use [hx-spec-review](hx-spec-review) to look for gaps and [hx-test-cases](hx-test-cases) to plan tests. These two skills require the full or a custom pack.
 
 ## Inputs and outputs
 

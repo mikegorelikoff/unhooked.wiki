@@ -24,6 +24,10 @@ To preview how a short request routes, run `hx route "generate a test for a crit
 
 **Related prerequisites** [`hx-spec`](hx-spec).
 
+## Practical handoff
+
+Set up a generator with the project's build, test and mutation commands and select a currently surviving mutant. The skill records a candidate as evidence when the checks pass. Bring that evidence to normal implementation and test planning. [Adapter and evidence setup](QA-and-evidence#test-generation-adapters).
+
 ## Inputs and outputs
 
 - Input `artifact` (artifact, required).
