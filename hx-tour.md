@@ -10,7 +10,7 @@ A three-step walkthrough of hx for new users: start, done, resume.
 
 **Use it when** someone is new to hx.
 
-**Example** Try starting a workflow, passing a gate and resuming it in another session.
+**Example** Start a workflow, name a gate a real skill could use and resume the tutorial in another session.
 
 ## Start
 
@@ -18,7 +18,7 @@ A three-step walkthrough of hx for new users: start, done, resume.
 hx start .agents/skills/hx-tour
 ```
 
-Run from the root of a project initialized with `hx init`. Install the full pack or choose this skill in a custom pack.
+Run from the root of a project initialized with `hx init`. The basic and full packs include this skill. You can also choose it in a custom pack.
 
 To preview how a short request routes, run `hx route "hx tour"`.
 
